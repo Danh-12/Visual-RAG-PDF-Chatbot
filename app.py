@@ -350,7 +350,7 @@ else:
             # Hiển thị nguồn trích dẫn & hình ảnh nếu có
             if msg["docs"]:
                 with st.expander("📚 Nguồn trích dẫn liên quan"):
-                    pages = sorted(list(set([doc["metadata"]["page"] for doc in msg["docs"] if doc["metadata"].get("page") and doc["metadata"].get("page"] > 0])))
+                    pages = sorted(list(set([doc["metadata"]["page"] for doc in msg["docs"] if doc["metadata"].get("page") and doc["metadata"].get("page") > 0])))
                     page_badges = "".join([f"<span class='cite-badge'>Trang {p}</span>" for p in pages])
                     st.markdown(f"**Nguồn từ:** {page_badges}", unsafe_allow_html=True)
                     st.write("---")
@@ -434,7 +434,7 @@ else:
             
             if docs:
                 with st.expander("📚 Nguồn trích dẫn liên quan"):
-                    pages = sorted(list(set([doc["metadata"]["page"] for doc in docs if doc["metadata"].get("page"] and doc["metadata"].get("page") > 0])))
+                    pages = sorted(list(set([doc["metadata"]["page"] for doc in docs if doc["metadata"].get("page") and doc["metadata"].get("page") > 0])))
                     page_badges = "".join([f"<span class='cite-badge'>Trang {p}</span>" for p in pages])
                     st.markdown(f"**Nguồn từ:** {page_badges}", unsafe_allow_html=True)
                     st.write("---")
